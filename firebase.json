@@ -1,0 +1,6 @@
+{
+  "react-native": {
+    "messaging_android_notification_channel_id": "default",
+    "messaging_ios_auto_registration_for_remote_messages": false
+  }
+}

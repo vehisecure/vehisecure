@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "787440580383",
+    "project_id": "vehi-85de2",
+    "storage_bucket": "vehi-85de2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787440580383:android:e670517a0410ad845ee22a",
+        "android_client_info": {
+          "package_name": "com.vehi.secure"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3GZDZLKSOVWl3iWUNa21Jtcg2FY7JhE8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

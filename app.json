@@ -1,0 +1,85 @@
+{
+  "expo": {
+    "name": "Vehi-Secure",
+    "slug": "vehi-app-secure",
+    "version": "1.0.13",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "vehi-app-secure",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vehi.secure",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "Vehi-Secure a besoin d'accéder à votre appareil photo pour prendre des photos des documents de véhicule et du numéro de châssis.",
+        "NSPhotoLibraryUsageDescription": "Vehi-Secure a besoin d'accéder à votre galerie pour sélectionner des photos de documents.",
+        "NSLocationWhenInUseUsageDescription": "Vehi-Secure a besoin d'accéder à votre localisation pour vous aider à retrouver les véhicules volés et notifier les propriétaires.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Vehi-Secure a besoin d'accéder à votre localisation pour vous aider à retrouver les véhicules volés et notifier les propriétaires.",
+        "UIBackgroundModes": ["remote-notification"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#000000"
+      },
+      "package": "com.vehi.secure",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://replit.com/"
+        }
+      ],
+      "expo-font",
+      "expo-web-browser",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Vehi-Secure a besoin d'accéder à votre appareil photo."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Vehi-Secure a besoin d'accéder à votre localisation."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#0066CC"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
